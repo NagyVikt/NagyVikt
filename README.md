@@ -4,9 +4,9 @@ I build open-source developer tools at [OpenCue](https://github.com/opencue), wi
 
 ## Selected projects
 
-- [GitGuardex](https://github.com/opencue/gitguardex) — I built Git worktree isolation, file claims, and pull-request gates into a workflow for parallel coding agents.
-- [Colony](https://github.com/opencue/colony) — I built a local coordination layer where agents can claim tasks and pass work to one another.
-- [Codex FleetUI](https://github.com/opencue/codex-fleetui) — I built a tmux dashboard and worker pool for operating multiple Codex accounts.
+- [AgenticBrowser](https://github.com/opencue/agenticbrowser) — Browser automation for AI agents that can reuse signed-in sessions, built as a Linux-first port of Ego Lite.
+- [Cue](https://github.com/opencue/cuecards) — Project-specific profiles that define which skills, MCP servers, and plugins Codex and Claude Code load.
+- [GitGuardex](https://github.com/opencue/gitguardex) — Git worktree isolation, file claims, and pull-request gates for teams running coding agents in parallel.
 
 [Website and contact](https://webu.hu/)
 
