@@ -145,18 +145,6 @@
 
 ---
 
-## 🎯 Current Focus
-
-```text
-🛡️ Shipping        GitGuardex — guardrails for Git workflows
-🐜 Building        Colony — multi-agent orchestration layer
-🚁 Steering        Codex FleetUI — control plane for agent swarms
-💬 Ask me about    Codex, Claude, multi-agent systems, Next.js + Rust
-⚡ Fun fact        Codex is a tool they said…
-```
-
----
-
 <div align="center">
 
 ### 💡 Random Dev Quote
